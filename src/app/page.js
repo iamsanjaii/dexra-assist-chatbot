@@ -43,8 +43,8 @@ export default function Home() {
           >
             <Image
               className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
+              src="/dexra-assist.png"
+              alt="Dexra Assist logomark"
               width={16}
               height={16}
             />
